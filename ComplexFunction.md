@@ -1,6 +1,7 @@
 # Class ComplexFunction 
-This class implements complex_function which extands function. This class holds a complex function which is made of an Operation and two functions. The data structure which holds this complex function is a binary tree, the root represents the operation and left and right are represented by a function each. A valid complexFunction has an two arguments for each operation: operation(function,function).
-Functions of class ComplexFunctions;
+This class implements complex_function which extands function. This class holds a complex function which is made of an Operation and two functions. The data structure which holds this complex function is a binary tree, the root represents the operation and left and right are represented by a function each. A valid complexFunction has an two arguments for each operation: operation(function,function). The string representing the Complex Function may include spaces.
+
+## Functions of class ComplexFunctions;
 
 Constructors:
 * •	ComplexFunction()
