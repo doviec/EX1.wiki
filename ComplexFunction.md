@@ -45,6 +45,7 @@ Constructors:
 
 `toString()`-return a String representing this complex function.
 
-`equals(Object obj)`- Indicates whether some other object is "equal to" this one.**_****** ***There is a programming problem to check if two complex functions are equivalent  for any x between – ∞ and +∞ for obvious reasons therefore I’ve chosen a range with jumps of 0.1 to examine if both functions are equal for all these given points.******_**
+`equals(Object obj)`- Indicates whether some other object is "equal to" this one.
+:skull_and_crossbones: **_****** ***There is a programming problem to check if two complex functions are equivalent  for any x between – ∞ and +∞ for obvious reasons therefore I’ve chosen a range with jumps of 0.1 to examine if both functions are equal for all these given points.******_**
 
 
