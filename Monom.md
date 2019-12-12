@@ -1,6 +1,6 @@
 # Class monom
- gets a string and checks if it’s a valid monom. Monom has two objects: power (int) which represents the exponent of the monom and the other object is coefficient (double) which holds the valid coefficient of the monom. A valid Monom is one from the shape of aX^b and may have the plus and minus symbols at a beginning of a monom, a - can be a double only, and b - may only b a valid int. A monom can have only the a factor or ax however if it has the b factor it has to come after the ^ symbol.
-The string representing the Monom may include spaces.
+Monom has two objects: power (int) which represents the exponent of the monom and the other object is coefficient (double) which holds the valid coefficient of the monom. A valid Monom is one from the shape of aX^b and may have the plus and minus symbols at a beginning of a monom, 'a' - can be a double only, and 'b' - may only b a valid int. A monom can have only the a factor or ax however if it has the b factor it has to come after the ^ symbol which comes after a/x factors.
+To initiate a Monom by a string it has to be a valid string which means it may not include symbols which aren’t numbers or ‘x’ ‘^’ ‘.’ The string representing the Monom may include spaces and may not be empty or include just spaces. 
 
 **Functions of class Monom;**
 
